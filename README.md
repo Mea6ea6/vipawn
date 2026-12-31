@@ -73,5 +73,5 @@ npx serve .
 ## Related projects
 - [vipawn-mockup](https://github.com/Mea6ea6/vipawn-mockup): the earlier single-page version
 
-## License / Notes
+## Notes
 Educational project. Brand names, logos and the promo video belong to their owners.
