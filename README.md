@@ -75,3 +75,6 @@ npx serve .
 
 ## Notes
 Educational project. Brand names, logos and the promo video belong to their owners.
+
+## License
+MIT, see [LICENSE](LICENSE).
